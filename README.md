@@ -1,6 +1,6 @@
 ﻿<div align="center">
 
-# 🛡️ SOC Labs
+#  SOC Labs
 
 A collection of the Windows, networking, and SOC labs I'm working through while I build toward an entry-level security role.
 
