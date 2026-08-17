@@ -1,0 +1,15 @@
+Log Name: System
+Source: Microsoft-Windows-Kernel-PnP
+Date: 2026-08-16 8:20:57 PM
+Event ID: 219
+Task Category: (212)
+Level: Warning
+
+Description:
+The driver \Driver\WUDFRd failed to load.
+Device: PCI\VEN_8086&DEV_461D&SUBSYS_0B921028&REV_04\3&11583659&0&20
+Status: 0xC0000365
+
+Notes:
+- This event occurred immediately after the forced shutdown/reboot sequence.
+- It is treated as post-reboot evidence, not proof of root cause.

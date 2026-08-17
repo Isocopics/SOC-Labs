@@ -1,0 +1,4 @@
+# Keep raw/private diagnostic artifacts out of the public repo
+*service-tag*
+*serial*
+*.dmp

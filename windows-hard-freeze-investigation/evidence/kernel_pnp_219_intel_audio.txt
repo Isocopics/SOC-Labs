@@ -1,0 +1,16 @@
+Log Name: System
+Source: Microsoft-Windows-Kernel-PnP
+Date: 2026-08-16 8:21:00 PM
+Event ID: 219
+Task Category: (212)
+Level: Warning
+
+Description:
+The driver \Driver\WUDFRd failed to load.
+Device: INTELAUDIO\DIF_0000&UIF_0000&CTLR_DEV_51C8&VEN_8086&DetectionVerification\5&1ccb64ea&0&DIF_000A&UIF_0000
+Status: 0xC0000365
+
+Notes:
+- This event references an Intel audio-related device.
+- Device Manager showed no active warnings after reboot.
+- The event occurred after the hard freeze and forced reboot, so it is not treated as a confirmed cause.
