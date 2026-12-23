@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "summary": {
+    "employees": 4,
+    "accounts": 8,
+    "human_accounts": 7,
+    "service_accounts_excluded": 1,
+    "disabled_human_accounts": 2,
+    "enabled_human_accounts": 5,
+    "findings": 3
+  },
+  "findings": [
+    {
+      "rule": "OFFBOARDING",
+      "severity": "critical",
+      "system": "directory",
+      "account_id": "e002-admin",
+      "employee_id": "E002",
+      "privileged": true,
+      "evidence": "Enabled human account mapped to a terminated employee.",
+      "recommended_action": "Verify departure and account owner; request authorized access revocation."
+    },
+    {
+      "rule": "OFFBOARDING",
+      "severity": "high",
+      "system": "vpn",
+      "account_id": "e003-vpn",
+      "employee_id": "E003",
+      "privileged": false,
+      "evidence": "Enabled human account mapped to a terminated employee.",
+      "recommended_action": "Verify departure and account owner; request authorized access revocation."
+    },
+    {
+      "rule": "UNMATCHED",
+      "severity": "medium",
+      "system": "directory",
+      "account_id": "unknown",
+      "employee_id": "",
+      "privileged": false,
+      "evidence": "Enabled human account has no matching employee ID in the supplied roster.",
+      "recommended_action": "Verify ownership and roster completeness before changing access."
+    }
+  ]
+}

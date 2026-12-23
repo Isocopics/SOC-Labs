@@ -1,0 +1,9 @@
+system,account_id,employee_id,enabled,privileged,account_type
+email,e001,E001,true,false,human
+directory,e002-admin,E002,true,true,human
+vpn,e003-vpn,E003,true,false,human
+email,e002,E002,false,false,human
+email,e004,E004,true,false,human
+directory,unknown,,true,false,human
+vpn,e003-alt,E003,false,false,human
+backup,svc-backup,,true,true,service
