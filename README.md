@@ -21,6 +21,12 @@ Some of these labs are pretty simple right now. That's intentional. I'm building
 | [Windows Authentication Event Log Analysis](./Windows-Authentication-Event-Log-Analysis/) | Looked through successful Windows logons and worked out what the different logon types, accounts, and processes meant |
 | [Windows Failed Logon](./Windows-Failed-Logon/) | Generated Event ID 4625 failures and investigated why the logons failed and whether the activity looked suspicious |
 
+## Reproducible practice labs
+
+| Lab | What it demonstrates |
+|---|---|
+| [Identity Access Audit](./Identity-Access-Audit/) | Read-only Python reconciliation of synthetic HR and account exports to flag offboarding gaps and unmatched enabled identities; includes sample findings and automated tests |
+
 ## What I'm working on now
 
 - Windows Security logs
